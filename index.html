@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Noman Al Nahian Portfolio</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css"> 
+<link rel="stylesheet" href="css/animate.css">
+ <link rel="stylesheet" href="css/owl.carousel.min.css"> 
+ <link rel="stylesheet" href="css/owl.theme.default.min.css"> 
+ <link rel="stylesheet" href="css/magnific-popup.css">
+  <link rel="stylesheet" href="css/aos.css">
+   <link rel="stylesheet" href="css/ionicons.min.css"> 
+   <link rel="stylesheet" href="css/flaticon.css"> 
+   <link rel="stylesheet" href="css/icomoon.css"> 
+   <link rel="stylesheet" href="css/style.css">
+
+
+
+
+
+<style>
+
+/*======================================
+//--//-->   ABOUT
+======================================*/
+
+.about-mf .box-shadow-full {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.about-mf .about-img {
+  margin-bottom: 2rem;
+}
+
+.about-mf .about-img img {
+  margin-left: 10px;
+}
+
+
+.skill-mf .progress {
+  background-color: #e0f7fa; /* very light sky blue track */
+  margin: .5rem 0 1.2rem 0;
+  border-radius: 10px; /* rounded corners for a modern look */
+  height: .7rem;
+  overflow: hidden; /* ensures the bar stays inside rounded corners */
+}
+
+.skill-mf .progress .progress-bar {
+  height: .7rem;
+  background: linear-gradient(90deg, #00bfff, #1e90ff); /* gradient sky blues */
+  border-radius: 10px 0 0 10px; /* rounded left*
+
+
+
+/* Animation styles */
+/* Typing animation */
+#typing-animation {
+  position: relative;
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(197, 194, 196);
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(20, end) infinite;
+}
+
+
+#typing-animation:before /* Typing container */
+#typing-animation {
+  position: relative;
+  display: inline-block;
+  font-size: 32px;
+  font-weight: 600;
+  color: #1e3a8a; /* deep bluish text */
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #3b82f6; /* bluish blinking cursor */
+  animation: typing 4s steps(30, end) 1s forwards, /* typing effect */
+             blink 0.8s step-end infinite;          /* cursor blink */
+}
+
+/* Typing animation */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* Cursor blink */
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+
+/* project image zoom effect */
+
+.zoom-effect {
+  overflow: hidden;
+  transition: transform 0.3s ease-out;
+}
+
+.zoom-effect:hover {
+  transform: scale(1.1);
+}
+
+
+</style>
+
+
+  </head>
+  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+	  
+	  
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+	    <div class="container">
+	      
+			<a class="navbar-brand" href="index.html">M. NOMAN AL NAHIAN</a>
+	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav nav ml-auto">
+	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
+	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+	  <section id="home-section" class="hero">
+		  <div class="home-slider  owl-carousel">
+	       <div class="slider-item ">
+	      	<div class="overlay"></div>
+	         <div class="container">
+	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
+	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/cv3.jpg);">
+	          	 <div class="overlay"></div>
+	          	</div>
+		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+		          	<div class="text">
+		          		<span class="subheading">Assalamualaikum!</span>
+			            <h1 class="mb-4 mt-3">I'm <span>Nahian</span></h1>
+
+						<!-- Element to contain animated typing -->
+						<span id="typing-animation"></span>
+
+						<script>
+
+						// Initialize the typing animation
+						const typingAnimationElement = document.getElementById('typing-animation');
+
+						// Create an array of typing text
+						const typingTexts = [
+						'Business Intelligence Analyst',
+						
+						// 'Teacher   ',
+						];
+
+						// Create a function to display the typing animation for a given text
+						function playTypingAnimation(text) {
+						// Loop through each character and add it to the element
+						for (let i = 0; i < text.length; i++) {
+							setTimeout(() => {
+							typingAnimationElement.textContent += text[i];
+							}, i * 200); // Increase the delay to slow down the typing animation
+						}
+
+						// Once the animation is complete, reset the text and start over
+						setTimeout(() => {
+							typingAnimationElement.textContent = '';
+							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
+						}, text.length * 200);
+						}
+
+						// Start the typing animation loop
+						playTypingAnimation(typingTexts[0]);
+
+						</script>
+
+						<br>
+						<br>
+			            <h2>BI ANALYST</h2>
+						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
+						<!-- <br> -->
+			            <p><a href="https://www.linkedin.com/in/noman-al-nahian-b81479308/" class="btn btn-primary py-3 px-4">Linkedin</a> 
+							<a href="https://github.com/noman204?tab=repositories" class="btn btn-white btn-outline-white py-3 px-4">My works</a></p>
+		            </div>
+		          </div>
+	        	</div>
+	        </div>
+	      </div>
+		</div>
+    </section>
+
+
+
+    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
+    	<div class="container">
+			<div class="row">
+				<div class="row d-flex align-items-stretch">
+				<!-- <div class="row d-flex"> -->
+					<div class="col-md-6 col-lg-5 d-flex">
+						<div class="img-about img d-flex align-items-stretch">
+							<div class="overlay">
+								<div class="row">
+									<div class="col-sm-6 col-md-5">
+									  <div class="about-img">
+										<img src="images/cv.jpg" class="img-fluid rounded b-shadow-a" alt="">
+									  </div>
+									</div>
+									<!-- Details next to profile image -->
+									<div class="col-sm-6 col-md-7">
+									  <div class="about-info">
+										<p><span class="title-s">Name : </span> <span>M. Noman Al Nahian</span></p>
+										<p><span class="title-s">EXPERIENCE : BI Analyst (PFQL)</span> <span>Former Data Analyst (EPIC GROUP)</span></p>
+										<!-- <p><span class="title-s">Company: </span> <span>EPIC GROUP</span></p> -->
+										<p><span class="title-s">Job Role : </span> <span>Business Intelligence Analyst</span></p>
+										<p><span class="title-s">Address : </span> <span> Dhaka, Bangladesh</span></p>
+									  </div>
+									</div>
+								  </div>
+
+								<div class="skill-mf">
+									<p class="title-s">Skills</p>
+									<span>POWER BI</span> <span class="pull-right">95%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>SQL</span> <span class="pull-right">95%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>Data Visualization</span> <span class="pull-right">95%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>Statistical Analysis</span> <span class="pull-right">95%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>PYTHON</span> <span class="pull-right">90%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
+						<div class="row justify-content-start pb-3">
+							<div class="col-md-12 heading-section ftco-animate">
+								
+								<h1 class="big">About</h1>
+								<h2 class="mb-4">About Me</h2>
+								
+								<p>I hold a Bachelor's and Master's in Statistics from Shahjalal University of Science and Technology,Sylhet, seeking a challenging role to apply my expertise in Data analytics, Business Analyst, Data science, Statistical analysis and programming. With hands-on experience in Microsoft Excel,Power BI,Python,SQL,R and advanced data visualization tools, as well as industry experience as a Data Analyst, I have a proven track record of optimizing processes and driving datainformed decision-making. As a Business Intelligence Analyst with proven industry experience, I am eager to contribute my skills in data analysis, reporting, and strategy to accelerate business growth and enable smarter, data-driven decisions. </p>
+								<ul class="about-info mt-4 px-md-0 px-2">
+									<li class="d-flex"><span>Profile:</span> <span>Statistician &amp; BI Analyst </span></li>
+									<!-- <li class="d-flex"><span>Domain:</span> <span>Retail, Ecommerce, BFSI &amp; Digital Marketing</span></li> -->
+									<li class="d-flex"><span>Education:</span> <span>B.Sc. & M.Sc. in Statistics</span></li>
+									<li class="d-flex"><span>Language:</span> <span>English, Bangla</span></li>
+									<li class="d-flex"><span>Professional Skills:</span> <span> Power BI, Excel, MySQL, Pythone, SPSS &amp; R</span></li>
+									<li class="d-flex"><span>Interest:</span> <span>Sports, Traveling,  Teaching</span></li>
+									
+								</ul>
+							</div>
+						</div>
+
+
+						<div class="counter-wrap ftco-animate d-flex mt-md-3">
+							<div class="text">
+								<p class="mb-4">
+									<!-- <span class="number" data-number="30">0</span> <span>+</span> -->
+									<!-- <span>&nbsp; Projects completed</span> -->
+								</p>
+								<p><a href="https://www.facebook.com/MdNomanAlNahian/" class="btn btn-primary py-3 px-3">FACEBOOK</a></p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+    </section>
+
+
+
+	
+    <section class="ftco-section ftco-no-pb" id="resume-section">
+    	<div class="container">
+    		<div class="row justify-content-center pb-5">
+          <div class="col-md-10 heading-section text-center ftco-animate">
+          	<h1 class="big big-2">Resume</h1>
+            <h2 class="mb-4">Resume</h2>
+            <p>I'm a data enthusiast who thrives on uncovering insights from numbers. I specialize in cleaning, analyzing, and visualizing data to empower businesses to make informed decisions.</p>
+          </div>
+        </div>
+		<div class="row">
+			<h1 class="big-4">EXPERIENCE</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+		<div class="row">
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">PFQL</span>
+						<h2>Business Intelligence Analyst </h2>
+						<span class="position">August 2025 - Present</span>
+						<p class="mt-4"> Papyrus FastQ (BD) Ltd. (PFQL) – A 100% export-oriented apparel accessories manufacturer specializing in printed and woven care labels, hangtags, screen prints, adhesive stickers, heat transfers, and leather patches. Committed to delivering premium-quality products to global clients while consistently exceeding industry standards.
+							After completing intensive professional training under the guidance of the Head of Credit Control, I transitioned into hands-on corporate experience, applying analytical skills to real-world business challenges.
+							<br>
+							<br>•	Data-Driven Insights: Collaborated with multiple departments to manage, analyze, and align business data, transforming raw data into actionable insights for strategic decision-making.
+							
+							<br>•	Credit Risk Management: Oversaw credit risk issues as a Credit Risk Analyst, streamlined workflows, and strengthened risk mitigation strategies across business operations.
+
+							
+							<br>•	Executive Reporting: Prepared and delivered accurate executive-level reports directly to the Honourable Managing Director, ensuring strategic objectives were met efficiently.
+
+ 
+							<ul>
+
+							</ul>
+						</p>
+					</div>
+
+					<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">EPIC GROUP</span>
+						<h2>Data Analyst (RDC Department)</h2>
+						<span class="position">December 2024 - May 2025</span>
+						<p class="mt-4"> Epic Group is a diversified apparel company specializing in textiles trading, fabric sourcing, world-class manufacturing, innovative design services, and sustainable solutions.
+							After navigating my very first corporate interview with long Process assessment, I’m thrilled to have been selected to join Epic Group. 
+							<br>
+							<br>•	Successfully launched my corporate career at EPIC GROUP as Executive – RDC Department , where I streamlined financial data analysis, optimized accounting workflows, and enhanced reporting accuracy using Advanced Excel and Power BI.
+
+							
+							<br>•	Acquired practical, hands-on experience in financial analytics, business intelligence, and process automation, while also supporting merchandising operations within the department – delivering actionable insights that supported strategic business decisions.
+
+							
+							<br>•	Proactively seeking opportunities in a dynamic, growth-focused environment to leverage my data-driven mindset, analytical acumen, and commitment to continuous improvement to drive measurable business impact.
+
+ 
+							<ul>
+
+							</ul>
+						</p>
+					</div>
+
+
+		<div class="row">
+			<h1 class="big-4">SKILLS & PROFESSIONAL CERTIFICATIONS</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+		<div class="row">
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">SKILLS</span>
+						<!-- <h2>Data Analyst</h2> -->
+						<!-- <span class="position">Merkle</span> -->
+						<!-- <p class="mt-4">Merkle, a leading CXM and media company with over 10K+ professionals globally. It's a part of Dentsu International.  -->
+							<ul>
+								<li> Programming & Data Analysis: Proficient in Python and SQL for data manipulation and analysis. </li>
+								<li> EXCEL: Advanced formulas, Data analysis, Data cleansing, Conditional formatting, Data visualization and Collaboration.</li>
+								<li> Power BI: Demonstrate expertise in data visualization, drive dashboard creation, spearhead report generation, and optimize DAX formulas.</li>
+								<li> SQL: Master querying, oversee database management, orchestrate data manipulation, manage joins and unions, and innovate with window functions.</li>
+								<li> Python: Leverage proficiency in data analysis, champion data visualization using numpy, pandas, matplotlib, seaborn, and scikit-learn.</li>
+								<li> Data Visualization: Adept at translating complex data insights into clear, impactful visualizations.   </li>
+								<li> Lightroom: Excel in photo editing, pioneer image organization, and lead in color grading. </li>
+								<li> Google Analytics 4 (GA4): Navigate event tracking, conduct conversion tracking, analyze funnels, interpret user behavior, generate custom reports, and facilitate data import.</li>
+								<li> SPSS: Navigate statistical analysis, manipulate data, lead hypothesis testing, manage regression analysis, and create impactful data visualizations.</li>
+								<li> R: Deploy basic understanding of statistical analysis, drive data manipulation, employ visualization techniques, and utilize programming functionalities.</li>
+								<li> Premiere Pro: Innovate in video editing, manage timelines, refine audio editing, implement transitions, effects, and enhance color correction techniques.</li>
+								<li> Leadership & Communication: Demonstrated leadership and excellent communication in team settings.   </li>
+							</ul>
+						</p>
+					</div>
+
+				</div>
+
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">PROFESSIONAL CERTIFICATIONS</span>
+						<!-- <h2>Data Analyst</h2> -->
+						<!-- <span class="position">iQuanti</span> -->
+						<!-- <p class="mt-4">iQuanti is a data-driven digital marketing analytics and solutions company, helps top 100 global brands.  -->
+							<ul>
+								<li> Business Analysis & Process Management (COURSERA)</li>
+								<li> Advanced Dax for Power BI  (MAVEN ANALYTICS)</li>
+								<li> Professional Certificate in Data Analysis (MTF-Institute of Management, Technology and Finance)</li>
+								<li> Business Analyst Certification (UDEMY)</li>
+								<li> Python Machine Learning (UDEMY	)</li>
+								<li> R Programming (HACKER RANK)</li>
+								<li> Intermediate Machine Learning(KAGGLE)</li>
+								<li> Introduction to Microsoft Excel (COURSERA)</li>
+								<li> Data Analytics using Excel (GREAT LEARNING ACADEMY) </li>
+								<li> Certificate of Completion : SPSS,STATA,R & SAS (Dept. Of Statistics,SUST)  </li>
+								<li> Data Science in Python: Data Prep & EDA (MAVEN ANALYTICS)</li>
+								<li> Lean Six Sigma White Belt (OPEXLEADER)</li>
+								<li> From Excel to Power BI (COURSERA)</li>
+								<li> Power BI Full Course (SIMPLI LEARN)</li>
+								<li> Advanced SQL (KAGGLE)</li>
+								<li> Advanced SQL (HACKER RANK)</li>
+								<li> Python (HACKER RANK)</li>
+								<li> Python programming (KAGGLE)</li>
+								<li> Explainable AI in Pythone (DATACamp)</li>
+								<li> Large Language Models For Business (DATACamp)</li>
+								<li> Python for Data Analysis (GREAT LEARNING ACADEMY)</li>
+								<li> SQL for Data Science (GREAT LEARNING ACADEMY)</li>
+								<li> Pandas(KAGGLE)</li>
+							</ul>
+						</p>
+					</div>
+
+				</div>
+			</div>
+
+		<br>
+		<br>
+
+		<div class="row">
+			<h1 class="big-4">Education</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+			<div class="row">
+    			<div class="col-md-12">
+    				<div class="resume-wrap ftco-animate">
+    					<span class="date">University</span>
+    					<h2>Shahjalal University Of Science & Technology, Sylhet</h2>
+    					<span class="position">B.Sc. & M.Sc. in Statistics
+						</span>
+    					<!-- <p class="mt-4">Grade: First class distinction.</p> -->
+    				</div>
+    			</div>
+
+    			<div class="col-md-12">
+    				<div class="resume-wrap ftco-animate">
+    					<span class="date">College</span>
+    					<h2>Govt Azizul Haque College, Bogura</h2>
+    					<span class="position">HSC (2016)</span>
+    					<p class="mt-4">Grade: GPA 5.00</p>
+    				</div>
+				</div>
+    		</div>
+			<div class="col-md-12">
+				<div class="resume-wrap ftco-animate">
+					<span class="date">School</span>
+					<h2>BIAM Model School & College, Bogura</h2>
+					<span class="position">SSC (2014)</span>
+					<p class="mt-4">Grade: GPA 5.00</p>
+				</div>
+			</div>
+		</div>
+
+    		<div class="row justify-content-center mt-5">
+    			<div class="col-md-6 text-center ftco-animate">
+    				<!-- <p><a href="#" class="btn btn-primary py-4 px-5">Download CV</a></p> -->
+    			</div>
+    		</div>
+    	</div>
+    </section>
+
+   
+
+    <section class="ftco-section" id="project-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-5">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Projects</h1>
+            <h2 class="mb-4">Projects</h2>
+            <p>Below are the sample Data Analytics projects on Power BI , Excel , SQL , Python.</p>
+          </div>
+        </div>
+        <div class="row d-flex">
+          <div class="col-md-4 d-flex ftco-animate">
+          	<div class="blog-entry justify-content-end">
+              <a href="https://app.powerbi.com/groups/me/reports/be452a71-c211-4bb5-bb21-4ff5ac01dfea/ReportSectionc69e380512db0e81bdc5?experience=power-bi" class="block-20 zoom-effect" style="background-image: url('images/HR.png');">
+              </a>
+              <div class="text mt-3 float-right d-block">
+
+                <h3 class="heading"><a href="https://app.powerbi.com/groups/me/reports/be452a71-c211-4bb5-bb21-4ff5ac01dfea/ReportSectionc69e380512db0e81bdc5?experience=power-bi">HR Attrition Dashboard</a></h3>
+                <p>	This project involved designing and developing a comprehensive HR analytics dashboard in Power BI using workforce data from a pharmaceutical company. The dashboard delivers actionable insights across key HR domains, including demographics, attrition trends, wellness, departmental turnover, and performance metrics. It highlights critical relationships—such as the impact of work-life balance and promotions on employee attrition—helping HR leaders identify and address high-risk groups. Interactive filters and drill-down features enable in-depth analysis, while a clear visual design ensures accessibility for stakeholders. Overall, the solution empowers data-driven HR decisions to enhance employee engagement and retention.
+					</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex ftco-animate">
+          	<div class="blog-entry justify-content-end">
+              <a href="https://app.powerbi.com/groups/me/reports/d9281e01-0645-43a7-b9c8-a0d113d0f737/a8fe11084724eee54217?experience=power-bi" class="block-20 zoom-effect" style="background-image: url('images/Screenshot\ 2024-10-27\ 214236.png');">
+              </a>
+              <div class="text mt-3 float-right d-block">
+
+                <h3 class="heading"><a href="https://app.powerbi.com/groups/me/reports/d9281e01-0645-43a7-b9c8-a0d113d0f737/a8fe11084724eee54217?experience=power-bi">Automotive Business Intelligence Dashboard Development</a></h3>
+                <p>Developed an interactive dashboard to analyze total sales, profit margins, and top-selling products across multiple years and categories, enabling data-driven decision-making for the automotive industry.The company achieved a 39.84% profit margin and $9.6 million in sales, with a 54.97% increase in 2004.The Ferrari 360 was the top-seller, and classic cars dominated 40.13% of total sales.Strong customer bases in North America and Europe support strategic sales growth.Dashboard features include drill-down capability and dynamic filtering for detailed insights.Enhanced stakeholder reporting and forecasting accuracy through real-time visual analytics.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex ftco-animate">
+          	<div class="blog-entry">
+              <a href="https://app.powerbi.com/groups/me/reports/afbffc46-1372-44ea-9cd9-e9e18611d6cd/ReportSection?experience=power-bi" class="block-20 zoom-effect" style="background-image: url('images/sql.png');">
+              </a>
+              <div class="text mt-3 float-right d-block">
+
+                <h3 class="heading"><a href="https://app.powerbi.com/groups/me/reports/afbffc46-1372-44ea-9cd9-e9e18611d6cd/ReportSection?experience=power-bi">Healthcare Insurance & Membership Analytics Dashboard</a></h3>
+                <p>This project involves developing a comprehensive Power BI dashboard to analyze healthcare insurance data. It consolidates contract details, demographic information, membership status, and geographical distribution for insightful visualization. The dashboard highlights key metrics such as total contracts, member demographics, visit ratios, and regional trends. It also provides important findings related to hospital visits, regional disparities, and membership patterns. Overall, the project aims to support strategic decision-making and improve healthcare insurance management through data-driven insights.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+	<br>
+		<!-- added justify-content-center to center align the last two projects -->
+		<div class="row d-flex justify-content-center">  
+			<div class="col-md-4 d-flex ftco-animate">
+				<div class="blog-entry justify-content-end">
+				<a href="https://github.com/noman204/Airbnb_Market_Insights_Analysis_Dashboard" class="block-20 zoom-effect" style="background-image: url('images/excel.png');">
+				</a>
+				<div class="text mt-3 float-right d-block">
+  
+				  <h3 class="heading"><a href="https://github.com/noman204/Airbnb_Market_Insights_Analysis_Dashboard">AirBnb Market Insights Analysis Dashboard</a></h3>
+				  <p> This advanced dashboard provides an in-depth analysis of Airbnb data across prominent European cities, focusing on key factors such as booking trends, price variations, guest satisfaction, and accommodation types. With a total of 41,714 bookings, the data reveals an average price of €260, with significant differences between room types—from €138 for shared rooms to €290 for entire homes. Guest satisfaction is notably high at 93%, with cities like Amsterdam and Athens offering unique trends in the relationship between price and satisfaction. The dashboard also highlights accessibility by detailing average distances to metro stations and city centers, helping guests gauge convenience. Additionally, 28% of hosts are identified as Super Hosts, ensuring high-quality experiences, while 34% of properties cater to business travelers, reflecting the growing demand for professional accommodations. Leveraging Excel for detailed data visualization, this analysis serves as a vital resource for guests, hosts, and industry professionals aiming to understand market dynamics and optimize their offerings.</p>
+				</div>
+			  </div>
+			</div>
+			<div class="col-md-4 d-flex ftco-animate">
+				<div class="blog-entry justify-content-end">
+				<a href="https://app.powerbi.com/groups/me/reports/de9c33af-3f29-4480-9365-6733cc49facf/64717423aac38d90d721?experience=power-bi" class="block-20 zoom-effect" style="background-image: url('images/healthcare.png');">
+				</a>
+				<div class="text mt-3 float-right d-block">
+  
+				  <h3 class="heading"><a href="https://app.powerbi.com/groups/me/reports/de9c33af-3f29-4480-9365-6733cc49facf/64717423aac38d90d721?experience=power-bi">Healthcare Patient Wait Time & Case Type Analysis Dashboard</a></h3>
+				  <p>This comprehensive healthcare analytics project offers an insightful overview of patient wait times, case types, and outpatient versus inpatient trends over a defined period. By leveraging detailed weekly and monthly data, the dashboard enables healthcare administrators to monitor and optimize patient flow, improve resource allocation, and enhance service delivery. Key features include case type segmentation, waitlist duration analysis, and visualized trends, facilitating data-driven decision-making to improve operational efficiency and patient satisfaction. The dashboard also integrates real-time updates and predictive analytics to anticipate patient volumes and resource demands. Its intuitive interface supports quick access to critical KPIs, ensuring timely interventions. Historical comparisons highlight progress and pinpoint areas needing attention. Ultimately, this tool empowers healthcare institutions to elevate care quality while maximizing operational performance.</p>
+				</div>
+			  </div>
+			</div>
+		 </div>
+	  </div>
+    </section>
+
+	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
+      <div class="container">
+		<div class="row d-md-flex align-items-center">
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-14">
+              <div class="text">
+                <!-- <strong class="number" data-number="1 "></strong> -->
+                <!-- <span></span> -->
+              <!-- </div> -->
+            <!-- </div> -->
+          <!-- </div> -->
+          <!-- <div class="col-md d-flex justify-content-center counter-wrap ftco-animate"> -->
+            <!-- <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="30">0</strong>
+                <span>Projects</span>
+              <!-- </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18"> -->
+              <!-- <div class="text"> --> 
+                <!-- <strong class="number" data-number="1000">0</strong> -->
+                <!-- <span>Mentored Students</span> -->
+              <!-- </div> --> -->
+            <!-- </div> -->
+          <!-- </div> -->
+          <!-- <div class="col-md d-flex justify-content-center counter-wrap ftco-animate"> -->
+            <!-- <div class="block-18"> -->
+              <!-- <div class="text"> -->
+                <!-- <strong class="number" data-number="500">0</strong> -->
+                <!-- <span>Cups of coffee</span> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+	
+	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
+			<!-- <div class="container"> -->
+				<div class="row justify-content-center">
+					<div class="col-md-7 ftco-animate text-center">
+						<h2>More projects on<span> Github  </span> </h2>
+						<div class="heading"> <h4> I love to solve business problems &amp; uncover hidden data stories </h4>
+						<br>
+						<p><a href="https://github.com/noman204" class="btn btn-primary py-3 px-5">GitHub</a></p>
+						</div>
+					</div>
+				</div>
+			<!-- </div> -->
+		</div>
+	</section>
+
+
+
+    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+      <div class="container">
+      	<div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Contact</h1>
+            <h2 class="mb-4">Contact Me</h2>
+            <p>Below are the details to reach out to me!</p>
+          </div>
+        </div>
+
+        <div class="row d-flex contact-info mb-5">
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-map-signs"></span>
+          		</div>
+          		<h3 class="mb-4">Address</h3>
+	            <p>Dhaka, Bangladesh</p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-phone2"></span>
+          		</div>
+          		<h3 class="mb-4">Contact Number</h3>
+	            <p><a href="tel://0101010101">01767551155</a></p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-paper-plane"></span>
+          		</div>
+          		<h3 class="mb-4">Email Address</h3>
+	            <p><a href="mailto:info@yoursite.com">nomanalnahian74@gmail.com</a></p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-globe"></span>
+          		</div>
+          		<h3 class="mb-4">Download Resume</h3>
+	            <p><a href="#">resumelink</a></p>
+	          </div>
+          </div>
+
+		  <div class="container">
+			<br>
+			<br>
+			<div class="row justify-content-center">
+				<div class="col-md-7 ftco-animate text-center">
+					<!-- <h2>Have a<span> Question?  </span> <a href="https://forms.gle/uLaTShUKXraAvHJ77" class="btn btn-primary py-3 px-5">Click Here</a> </h2> -->
+				</div>
+			</div>
+				<br>
+					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+					  <li class="ftco-animate normal-txt">Find me on  </li>
+					  <!-- <li class="ftco-animate"><a href="https://www.youtube.com/"><span class="icon-youtube"></span></a></li> -->
+					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/noman-al-nahian-b81479308/"><span class="icon-linkedin"></span></a></li>  
+					  <!-- <li class="ftco-animate"><a href="https://twitter.com/"><span class="icon-twitter"></span></a></li> -->
+					  <li class="ftco-animate"><a href="https://www.facebook.com/MdNomanAlNahian"><span class="icon-facebook"></span></a></li>
+				      <li class="ftco-animate"><a href="https://www.instagram.com/noman_al_nahian/"><span class="icon-instagram"></span></a></li>
+					</ul>
+				<br>
+		   </div>
+   </div>
+ </section>
+
+
+ 
+	
+    <footer class="ftco-footer ftco-section">
+		<div class="container">
+		  <div class="row">
+			<div class="col-md-12 text-center">
+  
+			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+			</div>
+		  </div>
+		</div>
+	  </footer>
+
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  
+  <script src="js/main.js"></script>
+    
+  </body>
+</html>
